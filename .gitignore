@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets et variables d'environnement
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Airflow
+airflow/logs/
+airflow/config/simple_auth_manager_passwords.json
+airflow.cfg
+*.pid
+
+# Données et fichiers générés
+data/
+*.parquet
+*.csv
+*.orc
+*.avro
+*.log
+*.db
+*.sqlite
+
+# Spark / Hadoop
+spark-warehouse/
+metastore_db/
+derby.log/
+
+# Sauvegardes locales
+*.backup
+*.bak
+docker-compose.yml.backup
+
+# IDE et système
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
