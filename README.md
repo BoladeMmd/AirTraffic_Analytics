@@ -110,13 +110,16 @@ Elles constituent la couche de données destinée aux analyses et à la créatio
 ## Tableaux de bord Power BI
 
 ### Vue générale du tableau de bord
-![Vue générale](captures/dashboard_overview.png)
+<img width="752" height="424" alt="vue générale du tableau de bord" src="https://github.com/user-attachments/assets/76624362-45a3-49af-bb18-cb5c1b6c7e19" />
+
 
 ### Performance des compagnies aériennes
-![Performance des compagnies](captures/airline_performance.png)
+<img width="766" height="421" alt="performance des compagnies aériennes" src="https://github.com/user-attachments/assets/e4c6cbdf-fe07-4fcc-9e24-d1e2c3a8c6d3" />
+
 
 ### Analyse du trafic des aéroports et des retards
-![Trafic des aéroports et retards](captures/airport_traffic_and_delays.png)
+<img width="713" height="416" alt="analyse du trafic des aéroports et analyse des retards" src="https://github.com/user-attachments/assets/5bbc8e2b-abd4-41da-9acc-5d57313518ea" />
+
 
 ## 6. Installation et exécution
 
