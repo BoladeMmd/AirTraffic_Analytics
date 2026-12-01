@@ -57,6 +57,27 @@ Le projet repose sur les technologies suivantes :
 - Construction de tables analytiques.
 - Export des résultats vers PostgreSQL.
 
+
+##  Architecture du projet
+
+```mermaid
+flowchart TD
+    A["Données sources<br/>Parquet - 11,7 millions de vols"]
+    B["Apache Airflow<br/>Orchestration ETL"]
+    C["Bronze<br/>HDFS - Données brutes"]
+    D["Silver<br/>Spark - Nettoyage"]
+    E["Gold<br/>Spark - Agrégations"]
+    F["PostgreSQL<br/>Tables analytiques"]
+    G["Power BI<br/>Tableaux de bord"]
+
+    A --> B
+    B --> C
+    C --> D
+    D --> E
+    E --> F
+    F --> G
+```
+
 ## 4. Pipeline de données
 
 Le pipeline principal est orchestré par Apache Airflow.
@@ -85,6 +106,17 @@ Les principales tables analytiques produites sont :
 Ces tables sont stockées dans PostgreSQL, dans la base `airflow_analytics`.
 
 Elles constituent la couche de données destinée aux analyses et à la création de tableaux de bord Power BI.
+
+## Tableaux de bord Power BI
+
+### Vue générale du tableau de bord
+![Vue générale](captures/dashboard_overview.png)
+
+### Performance des compagnies aériennes
+![Performance des compagnies](captures/airline_performance.png)
+
+### Analyse du trafic des aéroports et des retards
+![Trafic des aéroports et retards](captures/airport_traffic_and_delays.png)
 
 ## 6. Installation et exécution
 
@@ -186,26 +218,12 @@ Ces contrôles permettent de distinguer les données exploitables des données n
 ## 10. Auteur
 
 Projet réalisé dans le cadre de la mise en pratique des compétences en Data Engineering, traitement distribué et Business Intelligence.
+**Boladé MAMADOU** **Data engineer & IA**
+
+**Mail** : bolademamadou7@gmai.com
+
 
 **AirTraffic Analytics – Data Engineering & Analytics**
 
-## 11. Architecture du projet
 
-```mermaid
-flowchart TD
-    A["Données sources<br/>Parquet - 11,7 millions de vols"]
-    B["Apache Airflow<br/>Orchestration ETL"]
-    C["Bronze<br/>HDFS - Données brutes"]
-    D["Silver<br/>Spark - Nettoyage"]
-    E["Gold<br/>Spark - Agrégations"]
-    F["PostgreSQL<br/>Tables analytiques"]
-    G["Power BI<br/>Tableaux de bord"]
-
-    A --> B
-    B --> C
-    C --> D
-    D --> E
-    E --> F
-    F --> G
-```
 
