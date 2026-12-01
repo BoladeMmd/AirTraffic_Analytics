@@ -76,6 +76,9 @@ Il comprend les étapes suivantes :
 
 Le projet dispose également d'un workflow indépendant permettant de vérifier les données Gold déjà construites.
 
+<img width="723" height="447" alt="PIPELINE BIG DATA AIRFLOW " src="https://github.com/user-attachments/assets/3bf9bc75-2842-401e-8f3f-b425bae6694d" />
+
+
 ## 5. Modèle analytique
 
 Les principales tables analytiques produites sont :
