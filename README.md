@@ -219,7 +219,7 @@ Ces contrôles permettent de distinguer les données exploitables des données n
 
 Projet réalisé dans le cadre de la mise en pratique des compétences en Data Engineering, traitement distribué et Business Intelligence.
 
-**Boladé MAMADOU** **Data engineer & IA**
+**Boladé MAMADOU**, **Data engineer & IA**
 
 **Mail** : bolademamadou7@gmai.com
 
