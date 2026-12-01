@@ -98,7 +98,7 @@ Elles constituent la couche de données destinée aux analyses et à la créatio
 ### Récupération du projet
 
 ```bash
-git clone https://github.com/VOTRE-PSEUDO/airtraffic-analytics.git
+git clone https://github.com/BoladeMmd/AirTraffic_Analytics.git
 cd airtraffic-analytics
 ```
 
@@ -188,3 +188,24 @@ Ces contrôles permettent de distinguer les données exploitables des données n
 Projet réalisé dans le cadre de la mise en pratique des compétences en Data Engineering, traitement distribué et Business Intelligence.
 
 **AirTraffic Analytics – Data Engineering & Analytics**
+
+## 11. Architecture du projet
+
+```mermaid
+flowchart TD
+    A["Données sources<br/>Parquet - 11,7 millions de vols"]
+    B["Apache Airflow<br/>Orchestration ETL"]
+    C["Bronze<br/>HDFS - Données brutes"]
+    D["Silver<br/>Spark - Nettoyage"]
+    E["Gold<br/>Spark - Agrégations"]
+    F["PostgreSQL<br/>Tables analytiques"]
+    G["Power BI<br/>Tableaux de bord"]
+
+    A --> B
+    B --> C
+    C --> D
+    D --> E
+    E --> F
+    F --> G
+```
+
