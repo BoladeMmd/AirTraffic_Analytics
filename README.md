@@ -60,23 +60,8 @@ Le projet repose sur les technologies suivantes :
 
 ##  Architecture du projet
 
-```mermaid
-flowchart TD
-    A["Données sources<br/>Parquet - 11,7 millions de vols"]
-    B["Apache Airflow<br/>Orchestration ETL"]
-    C["Bronze<br/>HDFS - Données brutes"]
-    D["Silver<br/>Spark - Nettoyage"]
-    E["Gold<br/>Spark - Agrégations"]
-    F["PostgreSQL<br/>Tables analytiques"]
-    G["Power BI<br/>Tableaux de bord"]
+<img width="412" height="296" alt="ARCHITECTURE AIRTRAFIC ANALYTICS" src="https://github.com/user-attachments/assets/5fbf9da1-899d-4a1b-8d48-415a60363649" />
 
-    A --> B
-    B --> C
-    C --> D
-    D --> E
-    E --> F
-    F --> G
-```
 
 ## 4. Pipeline de données
 
